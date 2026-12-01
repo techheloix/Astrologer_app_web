@@ -1,0 +1,44 @@
+# Secrets and machine-specific files
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pri
+key.properties
+local.properties
+google-services.json
+GoogleService-Info.plist
+noti_service.json
+bitpay-token.php
+/astrodev-20261201_web/public_html/config/paypage-payment.php
+
+# Database dumps and logs
+*.sql
+*.log
+
+# Dependencies, caches and build output
+node_modules/
+.gradle/
+.dart_tool/
+Pods/
+.symlinks/
+.DS_Store
+/Astrologer-app/android/build/
+/Astrologer-app/ios/build/
+/Customer-app/android/build/
+/Customer-app/ios/build/
+/astrodev-20261201_web/public_html/vendor/
+**/public/public/
+
+# Personal data uploaded by users
+**/storage/**/profile/
+**/storage/**/profileImage/
+**/storage/images/documents/
+**/storage/images/InvoiceSignature*
+**/storage/images/profile_*
+**/storage/images/user_*
+**/storage/images/astrologer_[0-9]*
+**/storage/uploads/user_*

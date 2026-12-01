@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sk -o /dev/null -w \"image file HTTP %{http_code}\\\\n\" \"https://astrodev.guru/public/storage/profile/user_3_1790053483.png\")",
+      "Bash(curl -sk -b /tmp/cookies.txt https://astrodev.guru/my-account -o /tmp/acc2.html)"
+    ]
+  }
+}
