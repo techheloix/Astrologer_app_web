@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "473937220027",
+    "project_id": "astrodev-guru",
+    "storage_bucket": "astrodev-guru.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473937220027:android:951ff0dba3fec5281e349e",
+        "android_client_info": {
+          "package_name": "com.astrologer.astrodevguru"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpJ-E77NFFOo90sI0Et8Izu4EklrH4ALE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473937220027:android:d9e450fb843b92141e349e",
+        "android_client_info": {
+          "package_name": "com.user.astrodevguru"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpJ-E77NFFOo90sI0Et8Izu4EklrH4ALE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
